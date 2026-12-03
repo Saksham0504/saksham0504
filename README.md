@@ -14,7 +14,7 @@
 
 ## About
 
-I'm the founder of **[Internet Geeks](https://internetgeeks.in)**, a creative-tech studio based in Delhi NCR. We build end-to-end digital experiences: websites, videos and everything in between.
+Hey, I’m Saksham — founder of **[Internet Geeks](https://internetgeeks.in)**, a creative-tech studio based in Delhi NCR. We build end-to-end digital experiences: websites, videos and everything in between.
 
 My approach is simple. Websites that look sharp, load fast and say what they need to say. No fluff, no over-engineering.
 
